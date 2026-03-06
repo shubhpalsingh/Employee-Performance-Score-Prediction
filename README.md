@@ -4,7 +4,7 @@ This notebook builds and compares several classification models on a large, synt
 
 ## Dataset
 
-The dataset contains **100,000 employee records** with demographic, employment, and performance features. [file:18]  
+The dataset contains **100,000 employee records** with demographic, employment, and performance features. 
 Example columns include:
 
 - Employee_ID, Department, Gender, Age, Job_Title, Hire_Date  
@@ -17,7 +17,7 @@ The notebook also constructs multiple binary targets/questions to evaluate diffe
 
 ## Goal
 
-The main goal is to perform **multi-binary classification** on employee-related questions (e.g., promotion, resignation, satisfaction thresholds) using different machine learning algorithms, and then compare their performance. [file:18]
+The main goal is to perform **multi-binary classification** on employee-related questions (e.g., promotion, resignation, satisfaction thresholds) using different machine learning algorithms, and then compare their performance. 
 
 ## Models Used
 
@@ -30,7 +30,7 @@ The notebook imports and trains several classical classifiers:
 - Gaussian Naive Bayes  
 - K-Nearest Neighbors (KNN)  
 
-Model performance is evaluated using accuracy and detailed classification metrics. [file:18]
+Model performance is evaluated using accuracy and detailed classification metrics.
 
 ## Key Features of the Notebook
 
@@ -44,7 +44,7 @@ Model performance is evaluated using accuracy and detailed classification metric
   - Example “question” feature vector  
   - Actual vs predicted labels for several target questions  
 
-In the final table, models such as Decision Tree, Random Forest, SVM, Naive Bayes, KNN, and a custom multi-binary approach are compared side by side on accuracy and predictions. [file:18]
+In the final table, models such as Decision Tree, Random Forest, SVM, Naive Bayes, KNN, and a custom multi-binary approach are compared side by side on accuracy and predictions.
 
 ## Requirements
 
