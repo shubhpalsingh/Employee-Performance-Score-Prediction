@@ -13,7 +13,7 @@ Example columns include:
 - Remote_Work_Frequency, Team_Size, Training_Hours, Promotions  
 - Employee_Satisfaction_Score, Resigned (binary target)  
 
-The notebook also constructs multiple binary targets/questions to evaluate different classification strategies. [file:18]
+The notebook also constructs multiple binary targets/questions to evaluate different classification strategies. 
 
 ## Goal
 
